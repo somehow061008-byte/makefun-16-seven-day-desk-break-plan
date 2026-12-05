@@ -1,3 +1,4 @@
+# Writes the confirmed entry text to /output/entry.txt
 import os
 
 ENTRY = """5 minutes a day, no equipment. Move slowly, never force a stretch; stop if you feel pain, numbness or dizziness.
